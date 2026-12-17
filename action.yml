@@ -20,7 +20,7 @@ runs:
   steps:
     - name: Render Matrix
       id: render
-      run: ${{ github.action_path }}/src/render_github_workflow_matrix.sh
+      run: ${{ github.action_path }}/src/render-github-workflow-matrix.sh
       shell: sh
       env:
         INPUT_TOOLS: ${{ inputs.tools }}
